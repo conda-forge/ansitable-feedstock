@@ -1,5 +1,5 @@
 {% set name = "ansitable" %}
-{% set version = "1.2.0" %}
+{% set version = "1.2.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ansitable-{{ version }}.tar.gz
-  sha256: 6da7ff19e986ca02cb64addfd8dbfba8b61054fff8e0efe458b78fd0a2d9ca1b
+  sha256: 9ee9415fd8573a958199e725072508162cd466718300cefb58800b570ccc9c13
 
 build:
   number: 0
